@@ -9,6 +9,8 @@ _site/
 Gemfile.lock
 vendor/
 
+!assets/vendor
+
 # Gems
 *.gem
 
